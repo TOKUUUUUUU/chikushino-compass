@@ -1,59 +1,421 @@
-@AGENTS.md のルールに従って、既存の `chikushino-compass.html` と同じデザインテイスト（#00b7ce・#E6F8FA・UDフォント）で、スマホで2スクロールで読み切れるシンプルなプロフィールページ `profile.html` を作成してください（既存の `chikushino-compass.html` は変更しないでください）。
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>清川 徳朗（きよかわ とくろう）プロフィール</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
 
-1. デザイン・読みやすさの仕様
-- Google Fonts から「BIZ UDPGothic」（ウェイト 400 と 700）を読み込み、画面全体に適用してください。
-- 全体の背景色: `#E6F8FA` / 基本の文字色: `#333333` / イメージカラー: `#00b7ce`
-- スマホ画面（最大横幅 480px 程度）で見やすい1カラムレイアウトにし、PCでは中央に表示してください。
-- 各セクションは白背景（`#FFFFFF`）、角丸（`border-radius: 14px`）、薄い影（`box-shadow: 0 3px 8px rgba(0, 183, 206, 0.12)`）のカードデザインにし、本文は 16px〜17px で読みやすくまとめてください。
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: #E6F8FA;
+      color: #333333;
+      font-family: "BIZ UDPGothic", -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+      font-size: 17px;
+      font-weight: 400;
+      line-height: 1.65;
+      -webkit-text-size-adjust: 100%;
+    }
 
-2. 掲載する内容（上から順番に配置）
+    .app-shell {
+      max-width: 480px;
+      min-height: 100vh;
+      margin: 0 auto;
+      background-color: #E6F8FA;
+      display: flex;
+      flex-direction: column;
+    }
 
-【ヘッダーエリア】
-- サブキャッチ: 小さな声を、市政へ。あなたに必要な支援を共に。
-- 氏名: 清川 徳朗（きよかわ とくろう）
-- 肩書・年齢: 訪問鍼灸師（15年以上）・保護司・1978年生まれ（48歳）
+    /* ヘッダーエリア */
+    .profile-header {
+      background-color: #FFFFFF;
+      color: #333333;
+      padding: 20px 16px 18px;
+      text-align: center;
+      border-top: 8px solid #00b7ce;
+      border-bottom: 2px solid #b8ecf2;
+      box-shadow: 0 2px 6px rgba(0, 183, 206, 0.1);
+    }
 
-【カード1：私の原点と想い】
-- 見出し: 「痛くて一人では行けないんだよ」その声が原点です
-- 本文:
-  15年以上、歩行が困難な方への訪問施術を続ける中で、次のような切実な声を数多く聞いてきました。
-  ・使える制度があることを知らない
-  ・手続きが複雑で、途中で諦めてしまう
-  ・そもそも、誰に相談すればいいか分からない
-  行政と市民の間にある「見えない壁」を取り払い、必要な支援へつなぐ橋渡し役になります。
+    .header-catch {
+      margin: 0 0 8px;
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.5;
+      color: #007d8e;
+    }
 
-【カード2：取り組みたい「3つの柱」】
-- 見出し: 取り組みたい「3つの柱」
-- 項目1: **1. 子育て・教育** — 親も子どもも孤立しないまちへ。不登校支援や放課後の居場所、学校・家庭・地域がつながる仕組みを後押しします。
-- 項目2: **2. 福祉・防災** — 「制度があっても届かない」隙間を埋める。窓口手続きや個別避難計画が現場に届いているかを点検し、地域の担い手の負担も軽減します。
-- 項目3: **3. 暮らし・移動** — 年齢を重ねても住み慣れた地域で暮らせるまちへ。免許返納後の移動や「のるーと」など、スマホが苦手な方でも使いやすい仕組みへ改善します。
+    .header-name {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1.35;
+      color: #333333;
+    }
 
-【カード3：プロフィール・経歴】
-- 見出し: プロフィール・経歴
-- 箇条書きリスト:
-  - **基本**：1978年生まれ（48歳）・筑紫野市美しが丘南在住・妻と娘2人の4人家族
-  - **学歴**：明治国際医療大学卒業、同大学院修士課程修了（鍼灸学修士）
-  - **職歴**：祐森クリニック 鍼灸責任者、福岡天神医療リハビリ専門学校 専任講師を経て、2011年より筑紫野市を中心に訪問鍼灸師として活動（介護予防運動指導員・メンタルケアスペシャリスト）
-  - **地域活動**：保護司（法務大臣委嘱・現在）、元つくし青年会議所
-  - **趣味**：子どもたちとの空手、園芸、牛の放牧の手伝い、山登り
+    .header-meta {
+      margin: 8px 0 0;
+      font-size: 15px;
+      font-weight: 400;
+      line-height: 1.5;
+      color: #4a5568;
+    }
 
-【カード4：地域・医療の現場からの推薦の声】
-- 見出し: 期待の声が届いています
-- 推薦1（枠付きボックス）:
-  - **島松内科 理事長 島松 和正先生**
-  - 「15年以上、高齢者や障害のある方のご自宅や施設へ足を運び『生の声』に寄り添ってきました。現場を知る彼なら、必要な支援を行政へつなぐ『橋渡し役』になると確信しています。」
-- 推薦2（枠付きボックス）:
-  - **後援会会長（筑紫野市議会議員） 辻本 美恵子**
-  - 「『小さい声に耳を傾け、声も出せない人に寄り添う』という清川徳朗さんに託したいのです。皆様の温かいご支援を賜りますよう、お願い申し上げます。」
+    /* メインコンテンツ */
+    .profile-main {
+      flex: 1;
+      padding: 18px 16px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
 
-【ページ下部のリンクボタンエリア】
-- ボタン1（メイン・#00b7ce）: 筑紫野市 支援コンパス（制度・窓口案内）を開く
-  - URL: https://tokuuuuuuu.github.io/chikushino-compass/chikushino-compass.html
-- ボタン2（サブ・白背景に枠線）: 日々の活動の様子を見る（Instagram）
-  - URL: 【ここにInstagramのプロフィールURLを貼り付け】
-  - 注記: ※Instagramアプリまたはログイン画面が開きます
-- 外部リンクはすべて `target="_blank" rel="noopener noreferrer"` に設定してください。
+    /* カード共通 */
+    .card {
+      background-color: #FFFFFF;
+      border: 2px solid #00b7ce;
+      border-radius: 14px;
+      padding: 18px 16px;
+      box-shadow: 0 3px 8px rgba(0, 183, 206, 0.12);
+    }
 
-【フッター（ページ最下部に控えめな13px程度の文字で配置）】
-- 清川徳朗後援会
-- ご連絡・お問い合わせ：LINEトーク または kiyokawa.chikushino@gmail.com（`mailto:kiyokawa.chikushino@gmail.com`）
+    .card-heading {
+      margin: 0 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #b8ecf2;
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.45;
+      color: #007d8e;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 17px;
+      line-height: 1.65;
+      color: #333333;
+    }
+
+    .card p + p,
+    .card p + .voice-list,
+    .card .voice-list + p {
+      margin-top: 12px;
+    }
+
+    /* カード1：切実な声リスト */
+    .voice-list {
+      margin: 12px 0;
+      padding: 12px 14px;
+      list-style: none;
+      background-color: #f4fcfd;
+      border: 1px solid #b8ecf2;
+      border-left: 5px solid #00b7ce;
+      border-radius: 10px;
+    }
+
+    .voice-list li {
+      position: relative;
+      padding-left: 1.1em;
+      font-size: 17px;
+      line-height: 1.6;
+      color: #333333;
+    }
+
+    .voice-list li + li {
+      margin-top: 6px;
+    }
+
+    .voice-list li::before {
+      content: "・";
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-weight: 700;
+      color: #007d8e;
+    }
+
+    /* カード2：3つの柱 */
+    .pillar-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .pillar-item {
+      background-color: #f4fcfd;
+      border: 1px solid #b8ecf2;
+      border-left: 5px solid #00b7ce;
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+
+    .pillar-title {
+      margin: 0 0 4px;
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1.45;
+      color: #007d8e;
+    }
+
+    .pillar-desc {
+      margin: 0;
+      font-size: 17px;
+      line-height: 1.65;
+      color: #333333;
+    }
+
+    /* カード3：プロフィール・経歴 */
+    .bio-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .bio-list li {
+      position: relative;
+      padding-left: 1.1em;
+      font-size: 17px;
+      line-height: 1.65;
+      color: #333333;
+    }
+
+    .bio-list li::before {
+      content: "・";
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-weight: 700;
+      color: #007d8e;
+    }
+
+    .bio-label {
+      font-weight: 700;
+      color: #007d8e;
+    }
+
+    /* カード4：推薦の声 */
+    .endorsement-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .endorsement-box {
+      background-color: #f4fcfd;
+      border: 1px solid #b8ecf2;
+      border-radius: 10px;
+      padding: 14px;
+    }
+
+    .endorsement-author {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1.45;
+      color: #007d8e;
+    }
+
+    .endorsement-quote {
+      margin: 0;
+      font-size: 17px;
+      line-height: 1.65;
+      color: #333333;
+    }
+
+    /* リンクボタンエリア */
+    .cta-area {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 2px;
+    }
+
+    .btn-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      text-decoration: none;
+      min-height: 58px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      font-family: inherit;
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1.45;
+      cursor: pointer;
+      box-shadow: 0 3px 8px rgba(0, 183, 206, 0.12);
+      transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease;
+    }
+
+    .btn-link:hover,
+    .btn-link:active {
+      transform: translateY(2px);
+      box-shadow: 0 1px 3px rgba(0, 183, 206, 0.18);
+    }
+
+    .btn-primary {
+      background-color: #007d8e;
+      color: #FFFFFF;
+      border: 2px solid #00b7ce;
+    }
+
+    .btn-primary:hover,
+    .btn-primary:active {
+      background-color: #006a78;
+    }
+
+    .btn-secondary {
+      background-color: #FFFFFF;
+      color: #333333;
+      border: 2px solid #00b7ce;
+    }
+
+    .btn-secondary:hover,
+    .btn-secondary:active {
+      background-color: #f4fcfd;
+    }
+
+    .cta-note {
+      margin: -4px 0 0;
+      font-size: 13.5px;
+      line-height: 1.5;
+      text-align: center;
+      color: #4a5568;
+    }
+
+    /* フッター */
+    .profile-footer {
+      padding: 14px 16px 24px;
+      background-color: #E6F8FA;
+      border-top: 1px solid #b8ecf2;
+      color: #4a5568;
+      font-size: 13px;
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    .profile-footer p {
+      margin: 0;
+    }
+
+    .profile-footer p + p {
+      margin-top: 4px;
+    }
+
+    .footer-mail {
+      color: #007d8e;
+      font-weight: 700;
+      text-decoration: underline;
+      word-break: break-all;
+    }
+
+    a:focus-visible {
+      outline: 4px solid #ff9900;
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="profile-header">
+      <p class="header-catch">小さな声を、市政へ。あなたに必要な支援を共に。</p>
+      <h1 class="header-name">清川 徳朗（きよかわ とくろう）</h1>
+      <p class="header-meta">訪問鍼灸師（15年以上）・保護司・1978年生まれ（48歳）</p>
+    </header>
+
+    <main class="profile-main">
+      <!-- カード1：私の原点と想い -->
+      <section class="card" aria-labelledby="heading-origin">
+        <h2 id="heading-origin" class="card-heading">「痛くて一人では行けないんだよ」その声が原点です</h2>
+        <p>15年以上、歩行が困難な方への訪問施術を続ける中で、次のような切実な声を数多く聞いてきました。</p>
+        <ul class="voice-list">
+          <li>使える制度があることを知らない</li>
+          <li>手続きが複雑で、途中で諦めてしまう</li>
+          <li>そもそも、誰に相談すればいいか分からない</li>
+        </ul>
+        <p>行政と市民の間にある「見えない壁」を取り払い、必要な支援へつなぐ橋渡し役になります。</p>
+      </section>
+
+      <!-- カード2：取り組みたい「3つの柱」 -->
+      <section class="card" aria-labelledby="heading-pillars">
+        <h2 id="heading-pillars" class="card-heading">取り組みたい「3つの柱」</h2>
+        <div class="pillar-list">
+          <div class="pillar-item">
+            <h3 class="pillar-title">1. 子育て・教育</h3>
+            <p class="pillar-desc">親も子どもも孤立しないまちへ。不登校支援や放課後の居場所、学校・家庭・地域がつながる仕組みを後押しします。</p>
+          </div>
+          <div class="pillar-item">
+            <h3 class="pillar-title">2. 福祉・防災</h3>
+            <p class="pillar-desc">「制度があっても届かない」隙間を埋める。窓口手続きや個別避難計画が現場に届いているかを点検し、地域の担い手の負担も軽減します。</p>
+          </div>
+          <div class="pillar-item">
+            <h3 class="pillar-title">3. 暮らし・移動</h3>
+            <p class="pillar-desc">年齢を重ねても住み慣れた地域で暮らせるまちへ。免許返納後の移動や「のるーと」など、スマホが苦手な方でも使いやすい仕組みへ改善します。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- カード3：プロフィール・経歴 -->
+      <section class="card" aria-labelledby="heading-bio">
+        <h2 id="heading-bio" class="card-heading">プロフィール・経歴</h2>
+        <ul class="bio-list">
+          <li><span class="bio-label">基本</span>：1978年生まれ（48歳）・筑紫野市美しが丘南在住・妻と娘2人の4人家族</li>
+          <li><span class="bio-label">学歴</span>：明治国際医療大学卒業、同大学院修士課程修了（鍼灸学修士）</li>
+          <li><span class="bio-label">職歴</span>：祐森クリニック 鍼灸責任者、福岡天神医療リハビリ専門学校 専任講師を経て、2011年より筑紫野市を中心に訪問鍼灸師として活動（介護予防運動指導員・メンタルケアスペシャリスト）</li>
+          <li><span class="bio-label">地域活動</span>：保護司（法務大臣委嘱・現在）、元つくし青年会議所</li>
+          <li><span class="bio-label">趣味</span>：子どもたちとの空手、園芸、牛の放牧の手伝い、山登り</li>
+        </ul>
+      </section>
+
+      <!-- カード4：地域・医療の現場からの推薦の声 -->
+      <section class="card" aria-labelledby="heading-endorsements">
+        <h2 id="heading-endorsements" class="card-heading">期待の声が届いています</h2>
+        <div class="endorsement-list">
+          <div class="endorsement-box">
+            <p class="endorsement-author">島松内科 理事長 島松 和正先生</p>
+            <p class="endorsement-quote">「15年以上、高齢者や障害のある方のご自宅や施設へ足を運び『生の声』に寄り添ってきました。現場を知る彼なら、必要な支援を行政へつなぐ『橋渡し役』になると確信しています。」</p>
+          </div>
+          <div class="endorsement-box">
+            <p class="endorsement-author">後援会会長（筑紫野市議会議員） 辻本 美恵子</p>
+            <p class="endorsement-quote">「『小さい声に耳を傾け、声も出せない人に寄り添う』という清川徳朗さんに託したいのです。皆様の温かいご支援を賜りますよう、お願い申し上げます。」</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ページ下部のリンクボタンエリア -->
+      <nav class="cta-area" aria-label="関連リンク">
+        <a
+          class="btn-link btn-primary"
+          href="https://tokuuuuuuu.github.io/chikushino-compass/chikushino-compass.html"
+          target="_blank"
+          rel="noopener noreferrer"
+        >筑紫野市 支援コンパス（制度・窓口案内）を開く</a>
+
+        <a
+          class="btn-link btn-secondary"
+          href="https://www.instagram.com/kiyokawa.chikushino/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >日々の活動の様子を見る（Instagram）</a>
+        <p class="cta-note">※Instagramアプリまたはログイン画面が開きます</p>
+      </nav>
+    </main>
+
+    <footer class="profile-footer">
+      <p>清川徳朗後援会</p>
+      <p>ご連絡・お問い合わせ：LINEトーク または <a class="footer-mail" href="mailto:kiyokawa.chikushino@gmail.com">kiyokawa.chikushino@gmail.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>
