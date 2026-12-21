@@ -12,20 +12,29 @@
       box-sizing: border-box;
     }
 
-    html, body {
+    html {
+      margin: 0;
+      padding: 0;
+      font-size: 106.25%;
+      background-color: #E6F8FA;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
       margin: 0;
       padding: 0;
       background-color: #E6F8FA;
       color: #333333;
       font-family: "BIZ UDPGothic", -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
-      font-size: 17px;
+      font-size: 1rem;
       font-weight: 400;
       line-height: 1.65;
-      -webkit-text-size-adjust: 100%;
+      overflow-wrap: break-word;
     }
 
     .app-shell {
-      max-width: 480px;
+      width: 100%;
+      max-width: 28.235rem;
       min-height: 100vh;
       margin: 0 auto;
       background-color: #E6F8FA;
@@ -37,7 +46,7 @@
     .profile-header {
       background-color: #FFFFFF;
       color: #333333;
-      padding: 20px 16px 18px;
+      padding: 1.176rem 0.941rem 1.059rem;
       text-align: center;
       border-top: 8px solid #00b7ce;
       border-bottom: 2px solid #b8ecf2;
@@ -45,8 +54,8 @@
     }
 
     .header-catch {
-      margin: 0 0 8px;
-      font-size: 15px;
+      margin: 0 0 0.471rem;
+      font-size: 0.882rem;
       font-weight: 700;
       line-height: 1.5;
       color: #007d8e;
@@ -54,35 +63,40 @@
 
     .header-name {
       margin: 0;
-      font-size: 24px;
+      font-size: 1.412rem;
       font-weight: 700;
       line-height: 1.35;
       color: #333333;
     }
 
     .header-ruby {
-      display: inline-block;
-      margin-top: 2px;
-      font-size: 15px;
+      display: block;
+      margin-top: 0.118rem;
+      font-size: 0.882rem;
       font-weight: 700;
       line-height: 1.4;
     }
 
     .header-meta {
-      margin: 8px 0 0;
-      font-size: 15px;
+      margin: 0.471rem 0 0;
+      font-size: 0.882rem;
       font-weight: 400;
       line-height: 1.5;
       color: #4a5568;
     }
 
+    .header-meta-line {
+      display: block;
+    }
+
     /* メインコンテンツ */
     .profile-main {
       flex: 1;
-      padding: 18px 16px 24px;
+      padding: 1.059rem 0.941rem 1.412rem;
       display: flex;
       flex-direction: column;
-      gap: 18px;
+      gap: 1.059rem;
+      min-width: 0;
     }
 
     /* カード共通 */
@@ -90,15 +104,16 @@
       background-color: #FFFFFF;
       border: 2px solid #00b7ce;
       border-radius: 14px;
-      padding: 18px 16px;
+      padding: 1.059rem 0.941rem;
       box-shadow: 0 3px 8px rgba(0, 183, 206, 0.12);
+      min-width: 0;
     }
 
     .card-heading {
-      margin: 0 0 12px;
-      padding-bottom: 8px;
+      margin: 0 0 0.706rem;
+      padding-bottom: 0.471rem;
       border-bottom: 2px solid #b8ecf2;
-      font-size: 19px;
+      font-size: 1.118rem;
       font-weight: 700;
       line-height: 1.45;
       color: #007d8e;
@@ -106,7 +121,7 @@
 
     .card p {
       margin: 0;
-      font-size: 17px;
+      font-size: 1rem;
       line-height: 1.65;
       color: #333333;
     }
@@ -114,13 +129,13 @@
     .card p + p,
     .card p + .voice-list,
     .card .voice-list + p {
-      margin-top: 12px;
+      margin-top: 0.706rem;
     }
 
     /* カード1：切実な声リスト */
     .voice-list {
-      margin: 12px 0;
-      padding: 12px 14px;
+      margin: 0.706rem 0;
+      padding: 0.706rem 0.824rem;
       list-style: none;
       background-color: #f4fcfd;
       border: 1px solid #b8ecf2;
@@ -131,17 +146,18 @@
     .voice-list li {
       position: relative;
       padding-left: 1.1em;
-      font-size: 17px;
+      font-size: 1rem;
       line-height: 1.6;
       color: #333333;
     }
 
     .voice-list li + li {
-      margin-top: 6px;
+      margin-top: 0.353rem;
     }
 
     .voice-list li::before {
       content: "・";
+      content: "・" / "";
       position: absolute;
       left: 0;
       top: 0;
@@ -153,7 +169,7 @@
     .pillar-list {
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 0.706rem;
     }
 
     .pillar-item {
@@ -161,12 +177,12 @@
       border: 1px solid #b8ecf2;
       border-left: 5px solid #00b7ce;
       border-radius: 10px;
-      padding: 12px 14px;
+      padding: 0.706rem 0.824rem;
     }
 
     .pillar-title {
-      margin: 0 0 4px;
-      font-size: 17px;
+      margin: 0 0 0.235rem;
+      font-size: 1rem;
       font-weight: 700;
       line-height: 1.45;
       color: #007d8e;
@@ -174,7 +190,7 @@
 
     .pillar-desc {
       margin: 0;
-      font-size: 17px;
+      font-size: 1rem;
       line-height: 1.65;
       color: #333333;
     }
@@ -186,19 +202,20 @@
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 0.588rem;
     }
 
     .bio-list li {
       position: relative;
       padding-left: 1.1em;
-      font-size: 17px;
+      font-size: 1rem;
       line-height: 1.65;
       color: #333333;
     }
 
     .bio-list li::before {
       content: "・";
+      content: "・" / "";
       position: absolute;
       left: 0;
       top: 0;
@@ -215,19 +232,19 @@
     .endorsement-list {
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 0.706rem;
     }
 
     .endorsement-box {
       background-color: #f4fcfd;
       border: 1px solid #b8ecf2;
       border-radius: 10px;
-      padding: 14px;
+      padding: 0.824rem;
     }
 
     .endorsement-author {
-      margin: 0 0 6px;
-      font-size: 17px;
+      margin: 0 0 0.353rem;
+      font-size: 1rem;
       font-weight: 700;
       line-height: 1.45;
       color: #007d8e;
@@ -235,7 +252,7 @@
 
     .endorsement-quote {
       margin: 0;
-      font-size: 17px;
+      font-size: 1rem;
       line-height: 1.65;
       color: #333333;
     }
@@ -244,8 +261,8 @@
     .cta-area {
       display: flex;
       flex-direction: column;
-      gap: 12px;
-      margin-top: 2px;
+      gap: 0.706rem;
+      margin-top: 0.118rem;
     }
 
     .btn-link {
@@ -254,11 +271,11 @@
       justify-content: center;
       text-align: center;
       text-decoration: none;
-      min-height: 58px;
-      padding: 14px 16px;
+      min-height: 3.412rem;
+      padding: 0.824rem 0.941rem;
       border-radius: 14px;
       font-family: inherit;
-      font-size: 17px;
+      font-size: 1rem;
       font-weight: 700;
       line-height: 1.45;
       cursor: pointer;
@@ -295,8 +312,8 @@
     }
 
     .cta-note {
-      margin: -4px 0 0;
-      font-size: 13.5px;
+      margin: -0.235rem 0 0;
+      font-size: 0.794rem;
       line-height: 1.5;
       text-align: center;
       color: #4a5568;
@@ -304,11 +321,11 @@
 
     /* フッター */
     .profile-footer {
-      padding: 14px 16px 24px;
+      padding: 0.824rem 0.941rem 1.412rem;
       background-color: #E6F8FA;
       border-top: 1px solid #b8ecf2;
       color: #4a5568;
-      font-size: 13px;
+      font-size: 0.765rem;
       line-height: 1.6;
       text-align: center;
     }
@@ -318,7 +335,7 @@
     }
 
     .profile-footer p + p {
-      margin-top: 4px;
+      margin-top: 0.235rem;
     }
 
     .footer-mail {
@@ -329,8 +346,166 @@
     }
 
     a:focus-visible {
-      outline: 4px solid #ff9900;
-      outline-offset: 2px;
+      outline: 4px solid #004752;
+      outline-offset: 3px;
+      box-shadow: 0 0 0 3px #ffdd00;
+    }
+
+    /* ダークモード対応（コントラスト比4.5:1以上を確保） */
+    @media (prefers-color-scheme: dark) {
+      html,
+      body,
+      .app-shell,
+      .profile-footer {
+        background-color: #121619;
+        color: #f3f6f8;
+      }
+
+      .profile-header,
+      .card,
+      .btn-secondary {
+        background-color: #1b2126;
+        color: #f3f6f8;
+      }
+
+      .profile-header {
+        border-top-color: #5ce1e6;
+        border-bottom-color: #4a6b73;
+        box-shadow: none;
+      }
+
+      .card {
+        border-color: #5ce1e6;
+        box-shadow: none;
+      }
+
+      .card-heading {
+        border-bottom-color: #4a6b73;
+      }
+
+      .header-name,
+      .card p,
+      .voice-list li,
+      .pillar-desc,
+      .bio-list li,
+      .endorsement-quote {
+        color: #f3f6f8;
+      }
+
+      .header-meta,
+      .cta-note,
+      .profile-footer {
+        color: #d1d9e0;
+      }
+
+      .header-catch,
+      .card-heading,
+      .voice-list li::before,
+      .pillar-title,
+      .bio-list li::before,
+      .bio-label,
+      .endorsement-author,
+      .footer-mail {
+        color: #5ce1e6;
+      }
+
+      .voice-list,
+      .pillar-item,
+      .endorsement-box {
+        background-color: #242c33;
+        border-color: #4a6b73;
+      }
+
+      .voice-list,
+      .pillar-item {
+        border-left-color: #5ce1e6;
+      }
+
+      .btn-link {
+        box-shadow: none;
+      }
+
+      .btn-primary {
+        background-color: #006d7c;
+        color: #ffffff;
+        border-color: #5ce1e6;
+      }
+
+      .btn-primary:hover,
+      .btn-primary:active {
+        background-color: #005a66;
+      }
+
+      .btn-secondary {
+        border-color: #5ce1e6;
+      }
+
+      .btn-secondary:hover,
+      .btn-secondary:active {
+        background-color: #242c33;
+      }
+
+      .profile-footer {
+        border-top-color: #4a6b73;
+      }
+
+      a:focus-visible {
+        outline-color: #ffd166;
+        box-shadow: 0 0 0 3px #121619;
+      }
+    }
+
+    /* ハイコントラスト（強制カラー）モード対応 */
+    @media (forced-colors: active) {
+      .profile-header {
+        border-top: 8px solid CanvasText;
+        border-bottom: 2px solid CanvasText;
+        box-shadow: none;
+      }
+
+      .card {
+        border: 2px solid CanvasText;
+        box-shadow: none;
+      }
+
+      .card-heading {
+        border-bottom: 2px solid CanvasText;
+      }
+
+      .voice-list,
+      .pillar-item {
+        border: 1px solid CanvasText;
+        border-left: 5px solid CanvasText;
+      }
+
+      .endorsement-box {
+        border: 1px solid CanvasText;
+      }
+
+      .btn-link,
+      .btn-primary,
+      .btn-secondary {
+        forced-color-adjust: auto;
+        background-color: ButtonFace;
+        color: ButtonText;
+        border: 2px solid ButtonText;
+        box-shadow: none;
+      }
+
+      .btn-link:hover,
+      .btn-link:active {
+        border-color: Highlight;
+        outline: 2px solid Highlight;
+      }
+
+      .profile-footer {
+        border-top: 1px solid CanvasText;
+      }
+
+      a:focus-visible {
+        outline: 3px solid Highlight;
+        outline-offset: 2px;
+      }
     }
   </style>
 </head>
@@ -338,14 +513,14 @@
   <div class="app-shell">
     <header class="profile-header">
       <p class="header-catch">小さな声を、市政へ。あなたに必要な支援を、共に。</p>
-      <h1 class="header-name">清川 徳朗<br><span class="header-ruby">（きよかわ とくろう）</span></h1>
-      <p class="header-meta">訪問鍼灸師（15年以上）・保護司<br>1978年生まれ</p>
+      <h1 class="header-name">清川 徳朗 <span class="header-ruby">（きよかわ とくろう）</span></h1>
+      <p class="header-meta"><span class="header-meta-line">訪問鍼灸師（15年以上）・保護司</span> <span class="header-meta-line">1978年生まれ</span></p>
     </header>
 
     <main class="profile-main">
       <!-- カード1：私の原点と想い -->
       <section class="card" aria-labelledby="heading-origin">
-        <h2 id="heading-origin" class="card-heading">「痛くて一人では行けないんだよ」――その声が原点です</h2>
+        <h2 id="heading-origin" class="card-heading">「痛くて一人では行けないんだよ」<span aria-hidden="true">――</span>その声が原点です</h2>
         <p>15年以上、歩行が困難な方への訪問施術を続ける中で、次のような切実な声を数多く聞いてきました。</p>
         <ul class="voice-list">
           <li>使える制度があることを知らない</li>
@@ -391,11 +566,11 @@
         <h2 id="heading-endorsements" class="card-heading">期待の声が届いています</h2>
         <div class="endorsement-list">
           <div class="endorsement-box">
-            <p class="endorsement-author">島松内科 理事長 島松 和正 先生</p>
+            <h3 class="endorsement-author">島松内科 理事長 島松 和正 先生</h3>
             <p class="endorsement-quote">「15年以上、高齢者や障害のある方のご自宅や施設へ足を運び、『生の声』に寄り添ってきました。現場を知る彼なら、必要な支援を行政へつなぐ『橋渡し役』になると確信しています。」</p>
           </div>
           <div class="endorsement-box">
-            <p class="endorsement-author">後援会会長 辻本 美恵子</p>
+            <h3 class="endorsement-author">後援会会長 辻本 美恵子</h3>
             <p class="endorsement-quote">「『小さな声に耳を傾け、声も出せない人に寄り添う』という清川徳朗さんに託したいのです。皆様の温かいご支援を賜りますよう、お願い申し上げます。」</p>
           </div>
         </div>
@@ -408,6 +583,7 @@
           href="https://tokuuuuuuu.github.io/chikushino-compass/chikushino-compass.html"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="筑紫野市 支援コンパス（制度・窓口案内）を開く（別ウィンドウで開く）"
         >筑紫野市 支援コンパス（制度・窓口案内）を開く</a>
 
         <a
@@ -415,8 +591,9 @@
           href="https://www.instagram.com/kiyokawa.chikushino/"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="日々の活動の様子を見る（Instagram）（別ウィンドウで開く）"
         >日々の活動の様子を見る（Instagram）</a>
-        <p class="cta-note">※Instagramアプリまたはログイン画面が開きます</p>
+        <p class="cta-note"><span aria-hidden="true">※</span>Instagramアプリまたはログイン画面が開きます</p>
       </nav>
     </main>
 
