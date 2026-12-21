@@ -12,20 +12,29 @@
       box-sizing: border-box;
     }
 
-    html, body {
+    html {
+      margin: 0;
+      padding: 0;
+      font-size: 112.5%;
+      background-color: #E6F8FA;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
       margin: 0;
       padding: 0;
       background-color: #E6F8FA;
       color: #333333;
       font-family: "BIZ UDPGothic", -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
-      font-size: 18px;
+      font-size: 1rem;
       font-weight: 400;
       line-height: 1.65;
-      -webkit-text-size-adjust: 100%;
+      overflow-wrap: break-word;
     }
 
     .app-shell {
-      max-width: 480px;
+      width: 100%;
+      max-width: 26.667rem;
       min-height: 100vh;
       margin: 0 auto;
       background-color: #E6F8FA;
@@ -36,7 +45,7 @@
     .app-header {
       background-color: #FFFFFF;
       color: #333333;
-      padding: 18px 16px 14px;
+      padding: 1rem 0.889rem 0.778rem;
       text-align: center;
       border-top: 8px solid #00b7ce;
       border-bottom: 2px solid #b8ecf2;
@@ -45,22 +54,23 @@
 
     .app-title {
       margin: 0;
-      font-size: 24px;
+      font-size: 1.333rem;
       font-weight: 700;
       line-height: 1.35;
       color: #333333;
     }
 
     .app-subtitle {
-      margin: 4px 0 0;
-      font-size: 18px;
+      margin: 0.222rem 0 0;
+      font-size: 1rem;
       font-weight: 700;
       color: #007d8e;
     }
 
     .app-main {
       flex: 1;
-      padding: 20px 16px 28px;
+      padding: 1.111rem 0.889rem 1.556rem;
+      min-width: 0;
     }
 
     .step-badge {
@@ -69,16 +79,16 @@
       color: #007d8e;
       border: 2px solid #00b7ce;
       border-radius: 999px;
-      padding: 4px 14px;
-      font-size: 18px;
+      padding: 0.222rem 0.778rem;
+      font-size: 1rem;
       font-weight: 700;
-      margin-bottom: 12px;
+      margin-bottom: 0.667rem;
       box-shadow: 0 2px 6px rgba(0, 183, 206, 0.1);
     }
 
     .screen-heading {
-      margin: 0 0 18px;
-      font-size: 21px;
+      margin: 0 0 1rem;
+      font-size: 1.167rem;
       font-weight: 700;
       line-height: 1.45;
       color: #333333;
@@ -88,19 +98,19 @@
       background-color: #FFFFFF;
       border-left: 5px solid #00b7ce;
       border-radius: 10px;
-      padding: 10px 14px;
-      margin-bottom: 16px;
-      font-size: 18px;
+      padding: 0.556rem 0.778rem;
+      margin-bottom: 0.889rem;
+      font-size: 1rem;
       font-weight: 700;
       color: #333333;
       box-shadow: 0 3px 8px rgba(0, 183, 206, 0.12);
     }
 
-    /* 質問1: 2列×4行グリッド */
+    /* 質問1: 2列×4行グリッド（拡大・狭幅時は自動で1列に折り返し） */
     .category-grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 14px;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+      gap: 0.778rem;
     }
 
     .category-btn {
@@ -109,14 +119,14 @@
       align-items: center;
       justify-content: center;
       text-align: center;
-      min-height: 100px;
-      padding: 14px 10px;
+      min-height: 5.556rem;
+      padding: 0.778rem 0.556rem;
       background-color: #FFFFFF;
       color: #333333;
       border: 2px solid #00b7ce;
       border-radius: 14px;
       font-family: inherit;
-      font-size: 18px;
+      font-size: 1rem;
       font-weight: 700;
       line-height: 1.45;
       cursor: pointer;
@@ -135,33 +145,33 @@
       display: inline-block;
       background-color: #00b7ce;
       color: #1a2b2e;
-      font-size: 18px;
+      font-size: 1rem;
       font-weight: 700;
-      min-width: 34px;
-      padding: 1px 10px;
+      min-width: 1.889rem;
+      padding: 0.056rem 0.556rem;
       border-radius: 999px;
-      margin-bottom: 8px;
+      margin-bottom: 0.444rem;
     }
 
     /* 質問2: 縦並び大ボタン */
     .choice-list {
       display: flex;
       flex-direction: column;
-      gap: 15px;
+      gap: 0.833rem;
     }
 
     .choice-btn {
       display: block;
       width: 100%;
       text-align: left;
-      min-height: 74px;
-      padding: 16px;
+      min-height: 4.111rem;
+      padding: 0.889rem;
       background-color: #FFFFFF;
       color: #333333;
       border: 2px solid #00b7ce;
       border-radius: 14px;
       font-family: inherit;
-      font-size: 19px;
+      font-size: 1.056rem;
       font-weight: 700;
       line-height: 1.45;
       cursor: pointer;
@@ -180,28 +190,29 @@
     .result-list {
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 0.889rem;
     }
 
     .result-card {
       background-color: #FFFFFF;
       border: 2px solid #00b7ce;
       border-radius: 14px;
-      padding: 18px 16px;
+      padding: 1rem 0.889rem;
       box-shadow: 0 3px 8px rgba(0, 183, 206, 0.12);
+      min-width: 0;
     }
 
     .result-title {
-      margin: 0 0 10px;
-      font-size: 20px;
+      margin: 0 0 0.556rem;
+      font-size: 1.111rem;
       font-weight: 700;
       line-height: 1.45;
       color: #007d8e;
     }
 
     .result-desc {
-      margin: 0 0 16px;
-      font-size: 18px;
+      margin: 0 0 0.889rem;
+      font-size: 1rem;
       color: #333333;
     }
 
@@ -209,9 +220,9 @@
       background-color: #f4fcfd;
       border: 1px solid #b8ecf2;
       border-radius: 10px;
-      padding: 12px;
-      margin-bottom: 14px;
-      font-size: 18px;
+      padding: 0.667rem;
+      margin-bottom: 0.778rem;
+      font-size: 1rem;
     }
 
     .info-row {
@@ -220,13 +231,13 @@
     }
 
     .info-row + .info-row {
-      margin-top: 4px;
+      margin-top: 0.222rem;
     }
 
     .action-stack {
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 0.778rem;
     }
 
     .btn-link {
@@ -235,11 +246,11 @@
       justify-content: center;
       text-align: center;
       text-decoration: none;
-      min-height: 58px;
-      padding: 12px 14px;
+      min-height: 3.222rem;
+      padding: 0.667rem 0.778rem;
       border-radius: 14px;
       font-family: inherit;
-      font-size: 18px;
+      font-size: 1rem;
       font-weight: 700;
       line-height: 1.4;
       cursor: pointer;
@@ -266,25 +277,26 @@
     }
 
     .hours-note {
-      margin: -4px 0 0;
-      font-size: 14px;
+      margin: -0.222rem 0 0;
+      font-size: 0.778rem;
       line-height: 1.5;
       color: #4a5568;
     }
 
     /* LINE共有・控えエリア */
     .line-section {
-      margin-top: 22px;
+      margin-top: 1.222rem;
       background-color: #FFFFFF;
       border: 2px solid #00b7ce;
       border-radius: 14px;
-      padding: 18px 16px;
+      padding: 1rem 0.889rem;
       box-shadow: 0 3px 8px rgba(0, 183, 206, 0.12);
+      min-width: 0;
     }
 
     .line-section-title {
-      margin: 0 0 14px;
-      font-size: 19px;
+      margin: 0 0 0.778rem;
+      font-size: 1.056rem;
       font-weight: 700;
       color: #333333;
     }
@@ -292,7 +304,7 @@
     .line-btn-group {
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 0.778rem;
     }
 
     .btn-line-share {
@@ -302,14 +314,14 @@
       text-align: center;
       text-decoration: none;
       width: 100%;
-      min-height: 60px;
-      padding: 14px 16px;
+      min-height: 3.333rem;
+      padding: 0.778rem 0.889rem;
       background-color: #047835;
       color: #FFFFFF;
       border: 2px solid #025224;
       border-radius: 14px;
       font-family: inherit;
-      font-size: 18px;
+      font-size: 1rem;
       font-weight: 700;
       line-height: 1.4;
       cursor: pointer;
@@ -326,14 +338,14 @@
     .btn-preview-toggle {
       display: block;
       width: 100%;
-      min-height: 58px;
-      padding: 12px 14px;
+      min-height: 3.222rem;
+      padding: 0.667rem 0.778rem;
       background-color: #FFFFFF;
       color: #333333;
       border: 2px solid #00b7ce;
       border-radius: 14px;
       font-family: inherit;
-      font-size: 18px;
+      font-size: 1rem;
       font-weight: 700;
       line-height: 1.4;
       cursor: pointer;
@@ -349,7 +361,7 @@
     }
 
     .line-preview-box {
-      margin-top: 16px;
+      margin-top: 0.889rem;
       border: 2px solid #b8ecf2;
       border-radius: 14px;
       overflow: hidden;
@@ -359,14 +371,14 @@
     .line-preview-header {
       background-color: #007d8e;
       color: #FFFFFF;
-      padding: 10px 14px;
-      font-size: 16px;
+      padding: 0.556rem 0.778rem;
+      font-size: 0.889rem;
       font-weight: 700;
     }
 
     .line-talk-room {
       background-color: #7494c0;
-      padding: 16px 12px;
+      padding: 0.889rem 0.667rem;
       display: flex;
       justify-content: flex-end;
     }
@@ -377,15 +389,15 @@
       color: #1a1a1a;
       border: 1px solid #4c8c2b;
       border-radius: 14px;
-      padding: 14px;
-      font-size: 16px;
+      padding: 0.778rem;
+      font-size: 0.889rem;
       line-height: 1.55;
       white-space: pre-wrap;
       word-break: break-all;
     }
 
     .line-copy-area {
-      padding: 14px;
+      padding: 0.778rem;
       background-color: #f4fcfd;
       border-top: 1px solid #b8ecf2;
     }
@@ -393,14 +405,14 @@
     .btn-copy {
       display: block;
       width: 100%;
-      min-height: 56px;
-      padding: 12px 14px;
+      min-height: 3.111rem;
+      padding: 0.667rem 0.778rem;
       background-color: #FFFFFF;
       color: #333333;
       border: 2px solid #00b7ce;
       border-radius: 14px;
       font-family: inherit;
-      font-size: 18px;
+      font-size: 1rem;
       font-weight: 700;
       cursor: pointer;
       box-shadow: 0 3px 8px rgba(0, 183, 206, 0.12);
@@ -415,12 +427,12 @@
     }
 
     .copy-status {
-      margin: 10px 0 0;
-      font-size: 16px;
+      margin: 0.556rem 0 0;
+      font-size: 0.889rem;
       font-weight: 700;
       color: #047835;
       text-align: center;
-      min-height: 24px;
+      min-height: 1.333rem;
     }
 
     /* 下部ナビゲーション */
@@ -429,19 +441,19 @@
       bottom: 0;
       background-color: #E6F8FA;
       border-top: 2px solid #b8ecf2;
-      padding: 12px 16px;
+      padding: 0.667rem 0.889rem;
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 7.5rem), 1fr));
+      gap: 0.778rem;
       z-index: 10;
     }
 
     .nav-btn {
-      min-height: 56px;
-      padding: 10px 8px;
+      min-height: 3.111rem;
+      padding: 0.556rem 0.444rem;
       border-radius: 14px;
       font-family: inherit;
-      font-size: 18px;
+      font-size: 1rem;
       font-weight: 700;
       line-height: 1.3;
       cursor: pointer;
@@ -469,10 +481,10 @@
 
     /* 最下部フッター（免責事項） */
     .app-footer {
-      padding: 12px 16px 20px;
+      padding: 0.667rem 0.889rem 1.111rem;
       background-color: #E6F8FA;
       color: #4a5568;
-      font-size: 14px;
+      font-size: 0.778rem;
       line-height: 1.55;
       text-align: left;
     }
@@ -483,8 +495,251 @@
 
     button:focus-visible,
     a:focus-visible {
-      outline: 4px solid #ff9900;
-      outline-offset: 2px;
+      outline: 4px solid #004752;
+      outline-offset: 3px;
+      box-shadow: 0 0 0 3px #ffdd00;
+    }
+
+    /* ダークモード対応（コントラスト比4.5:1以上を確保） */
+    @media (prefers-color-scheme: dark) {
+      html,
+      body,
+      .app-shell,
+      .bottom-nav,
+      .app-footer {
+        background-color: #121619;
+        color: #f3f6f8;
+      }
+
+      .app-header,
+      .step-badge,
+      .selected-context,
+      .category-btn,
+      .choice-btn,
+      .result-card,
+      .line-section,
+      .btn-preview-toggle,
+      .line-preview-box,
+      .btn-copy,
+      .nav-btn {
+        background-color: #1b2126;
+        color: #f3f6f8;
+        box-shadow: none;
+      }
+
+      .app-header {
+        border-top-color: #5ce1e6;
+        border-bottom-color: #4a6b73;
+      }
+
+      .app-title,
+      .screen-heading,
+      .result-desc,
+      .line-section-title {
+        color: #f3f6f8;
+      }
+
+      .app-subtitle,
+      .step-badge,
+      .result-title {
+        color: #5ce1e6;
+      }
+
+      .step-badge,
+      .category-btn,
+      .choice-btn,
+      .result-card,
+      .line-section,
+      .btn-preview-toggle,
+      .btn-copy,
+      .nav-btn {
+        border-color: #5ce1e6;
+      }
+
+      .selected-context {
+        border-left-color: #5ce1e6;
+      }
+
+      .category-num {
+        background-color: #5ce1e6;
+        color: #121619;
+      }
+
+      .category-btn:hover,
+      .category-btn:active,
+      .choice-btn:hover,
+      .choice-btn:active,
+      .btn-preview-toggle:hover,
+      .btn-preview-toggle:active,
+      .btn-copy:hover,
+      .btn-copy:active,
+      .nav-btn:not(:disabled):hover,
+      .nav-btn:not(:disabled):active {
+        background-color: #242c33;
+      }
+
+      .info-box,
+      .line-copy-area {
+        background-color: #242c33;
+        border-color: #4a6b73;
+        color: #f3f6f8;
+      }
+
+      .line-preview-box {
+        border-color: #4a6b73;
+      }
+
+      .line-preview-header {
+        background-color: #006d7c;
+        color: #ffffff;
+      }
+
+      .line-talk-room {
+        background-color: #1e293b;
+      }
+
+      .line-bubble {
+        background-color: #234d20;
+        color: #f3f6f8;
+        border-color: #6ab04c;
+      }
+
+      .btn-link {
+        box-shadow: none;
+      }
+
+      .btn-primary {
+        background-color: #006d7c;
+        color: #ffffff;
+        border-color: #5ce1e6;
+      }
+
+      .btn-tel {
+        background-color: #1b6e35;
+        color: #ffffff;
+        border-color: #6ee7b7;
+      }
+
+      .btn-line-share {
+        background-color: #047835;
+        color: #ffffff;
+        border-color: #6ee7b7;
+        box-shadow: none;
+      }
+
+      .hours-note,
+      .app-footer {
+        color: #d1d9e0;
+      }
+
+      .copy-status {
+        color: #6ee7b7;
+      }
+
+      .bottom-nav {
+        border-top-color: #4a6b73;
+      }
+
+      .nav-btn:disabled {
+        background-color: #181d22;
+        color: #9aa5b1;
+        border-color: #36414a;
+      }
+
+      button:focus-visible,
+      a:focus-visible {
+        outline-color: #ffd166;
+        box-shadow: 0 0 0 3px #121619;
+      }
+    }
+
+    /* ハイコントラスト（強制カラー）モード対応 */
+    @media (forced-colors: active) {
+      .app-header {
+        border-top: 8px solid CanvasText;
+        border-bottom: 2px solid CanvasText;
+        box-shadow: none;
+      }
+
+      .step-badge,
+      .result-card,
+      .line-section,
+      .line-preview-box {
+        border: 2px solid CanvasText;
+        box-shadow: none;
+      }
+
+      .selected-context {
+        border: 1px solid CanvasText;
+        border-left: 5px solid CanvasText;
+        box-shadow: none;
+      }
+
+      .info-box,
+      .line-bubble {
+        border: 1px solid CanvasText;
+      }
+
+      .line-preview-header {
+        border-bottom: 1px solid CanvasText;
+      }
+
+      .line-copy-area {
+        border-top: 1px solid CanvasText;
+      }
+
+      .bottom-nav {
+        border-top: 2px solid CanvasText;
+      }
+
+      .category-num {
+        border: 1px solid ButtonText;
+      }
+
+      .category-btn,
+      .choice-btn,
+      .btn-link,
+      .btn-primary,
+      .btn-tel,
+      .btn-line-share,
+      .btn-preview-toggle,
+      .btn-copy,
+      .nav-btn {
+        forced-color-adjust: auto;
+        background-color: ButtonFace;
+        color: ButtonText;
+        border: 2px solid ButtonText;
+        box-shadow: none;
+      }
+
+      .nav-btn:disabled {
+        color: GrayText;
+        border-color: GrayText;
+      }
+
+      .category-btn:hover,
+      .category-btn:active,
+      .choice-btn:hover,
+      .choice-btn:active,
+      .btn-link:hover,
+      .btn-link:active,
+      .btn-line-share:hover,
+      .btn-line-share:active,
+      .btn-preview-toggle:hover,
+      .btn-preview-toggle:active,
+      .btn-copy:hover,
+      .btn-copy:active,
+      .nav-btn:not(:disabled):hover,
+      .nav-btn:not(:disabled):active {
+        border-color: Highlight;
+        outline: 2px solid Highlight;
+      }
+
+      button:focus-visible,
+      a:focus-visible {
+        outline: 3px solid Highlight;
+        outline-offset: 2px;
+      }
     }
   </style>
 </head>
@@ -503,7 +758,7 @@
     </nav>
 
     <footer class="app-footer">
-      <p>※本アプリは筑紫野市公式ホームページの公開情報をもとに作成した案内ツールです。制度の詳細や最新情報は、リンク先の公式ページまたは担当窓口にてご確認ください。</p>
+      <p><span aria-hidden="true">※</span>本アプリは筑紫野市公式ホームページの公開情報をもとに作成した案内ツールです。制度の詳細や最新情報は、リンク先の公式ページまたは担当窓口にてご確認ください。</p>
     </footer>
   </div>
 
@@ -1018,12 +1273,16 @@
 
     function renderResult(category, choice) {
       const results = category.skipQuestion2 ? category.directResults : choice.results;
-      const contextText = choice
-        ? category.number + ". " + category.label + " ＞ " + choice.label
-        : category.number + ". " + category.label;
-
       const badge = createEl("div", "step-badge", "ご案内");
-      const context = createEl("div", "selected-context", contextText);
+      const context = createEl("div", "selected-context");
+      context.appendChild(document.createTextNode(category.number + ". " + category.label));
+      if (choice) {
+        context.appendChild(document.createTextNode(" "));
+        const sep = createEl("span", "", "＞");
+        sep.setAttribute("aria-hidden", "true");
+        context.appendChild(sep);
+        context.appendChild(document.createTextNode(" " + choice.label));
+      }
       const heading = createEl("h2", "screen-heading", "こちらの窓口・ページをご案内します");
       const resultList = createEl("div", "result-list");
 
@@ -1054,6 +1313,7 @@
         urlBtn.rel = "noopener noreferrer";
         urlBtn.className = "btn-link btn-primary";
         urlBtn.textContent = item.urlButtonLabel;
+        urlBtn.setAttribute("aria-label", item.urlButtonLabel + "（別ウィンドウで開く）");
         actionStack.appendChild(urlBtn);
 
         if (item.phone) {
@@ -1064,7 +1324,16 @@
           actionStack.appendChild(telBtn);
 
           if (item.showOfficeHours) {
-            actionStack.appendChild(createEl("p", "hours-note", OFFICE_HOURS_NOTE));
+            const hoursNoteEl = createEl("p", "hours-note");
+            if (OFFICE_HOURS_NOTE.startsWith("※")) {
+              const noteSymbol = createEl("span", "", "※");
+              noteSymbol.setAttribute("aria-hidden", "true");
+              hoursNoteEl.appendChild(noteSymbol);
+              hoursNoteEl.appendChild(document.createTextNode(OFFICE_HOURS_NOTE.slice(1)));
+            } else {
+              hoursNoteEl.textContent = OFFICE_HOURS_NOTE;
+            }
+            actionStack.appendChild(hoursNoteEl);
           }
         }
 
@@ -1083,6 +1352,7 @@
       shareLink.rel = "noopener noreferrer";
       shareLink.className = "btn-line-share";
       shareLink.textContent = "LINEアプリで家族・自分に送る";
+      shareLink.setAttribute("aria-label", "LINEアプリで家族・自分に送る（別ウィンドウで開く）");
 
       const previewBtn = createEl(
         "button",
