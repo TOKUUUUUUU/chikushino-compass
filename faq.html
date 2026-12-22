@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>よくあるご質問（FAQ）｜筑紫野市・政治活動広報</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg-page: #f5f7f8;
+      --bg-card: #ffffff;
+      --bg-subtle: #eef3f6;
+      --bg-warn: #fff4db;
+      --text-main: #172026;
+      --text-sub: #334552;
+      --text-warn: #5c3b00;
+      --accent: #16425b;
+      --accent-text: #ffffff;
+      --border-main: #b7c4cd;
+      --border-strong: #556672;
+      --border-warn: #8f5e00;
+      --focus-ring: #9a3412;
+      --radius: 0.5rem;
+      --space-xs: 0.5rem;
+      --space-sm: 0.75rem;
+      --space-md: 1.25rem;
+      --space-lg: 2rem;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-page: #10151a;
+        --bg-card: #182028;
+        --bg-subtle: #222e39;
+        --bg-warn: #3a2c0c;
+        --text-main: #f1f5f8;
+        --text-sub: #d0dbe3;
+        --text-warn: #ffe5a3;
+        --accent: #9ad0f5;
+        --accent-text: #10151a;
+        --border-main: #4a5a68;
+        --border-strong: #8ea1b0;
+        --border-warn: #e0b34c;
+        --focus-ring: #ffd166;
+      }
+    }
+
+    @media (prefers-contrast: more) {
+      :root {
+        --bg-page: #ffffff;
+        --bg-card: #ffffff;
+        --bg-subtle: #f0f0f0;
+        --bg-warn: #ffffcc;
+        --text-main: #000000;
+        --text-sub: #000000;
+        --text-warn: #000000;
+        --accent: #002b5c;
+        --accent-text: #ffffff;
+        --border-main: #000000;
+        --border-strong: #000000;
+        --border-warn: #000000;
+        --focus-ring: #000000;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg-page: #000000;
+          --bg-card: #000000;
+          --bg-subtle: #141414;
+          --bg-warn: #2b2400;
+          --text-main: #ffffff;
+          --text-sub: #ffffff;
+          --text-warn: #ffffff;
+          --accent: #a6d8ff;
+          --accent-text: #000000;
+          --border-main: #ffffff;
+          --border-strong: #ffffff;
+          --border-warn: #ffffff;
+          --focus-ring: #ffff00;
+        }
+      }
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      font-size: 100%;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      font-family: "BIZ UDPGothic", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", sans-serif;
+      font-size: 1rem;
+      line-height: 1.8;
+      overflow-wrap: anywhere;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -10rem;
+      left: var(--space-sm);
+      z-index: 1000;
+      padding: var(--space-xs) var(--space-md);
+      background-color: var(--accent);
+      color: var(--accent-text);
+      border: 0.1875rem solid var(--focus-ring);
+      border-radius: var(--radius);
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    .skip-link:focus,
+    .skip-link:focus-visible {
+      top: var(--space-sm);
+      outline: 0.1875rem solid var(--focus-ring);
+      outline-offset: 0.1875rem;
+    }
+
+    :focus-visible {
+      outline: 0.1875rem solid var(--focus-ring);
+      outline-offset: 0.1875rem;
+    }
+
+    .container {
+      max-width: 50rem;
+      margin: 0 auto;
+      padding: var(--space-md);
+    }
+
+    header.site-header {
+      background-color: var(--bg-card);
+      border-bottom: 0.125rem solid var(--border-main);
+    }
+
+    .site-header h1 {
+      margin: 0 0 var(--space-xs);
+      font-size: 1.75rem;
+      line-height: 1.35;
+      color: var(--text-main);
+    }
+
+    .lead {
+      margin: 0;
+      color: var(--text-sub);
+    }
+
+    .section-block {
+      margin-top: var(--space-lg);
+    }
+
+    h2 {
+      margin: 0 0 var(--space-md);
+      font-size: 1.35rem;
+      line-height: 1.4;
+      border-bottom: 0.125rem solid var(--border-strong);
+      padding-bottom: 0.35rem;
+    }
+
+    h3 {
+      margin: 0 0 var(--space-sm);
+      font-size: 1.15rem;
+      line-height: 1.45;
+      color: var(--text-main);
+    }
+
+    p {
+      margin: 0 0 var(--space-sm);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 0.18rem;
+      font-weight: 700;
+    }
+
+    a:hover {
+      text-decoration-thickness: 0.1875rem;
+    }
+
+    .controls-panel {
+      background-color: var(--bg-card);
+      border: 0.125rem solid var(--border-main);
+      border-radius: var(--radius);
+      padding: var(--space-md);
+    }
+
+    .search-row {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      margin-bottom: var(--space-md);
+    }
+
+    .search-label,
+    .filter-label {
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .search-input-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      align-items: center;
+    }
+
+    input[type="search"] {
+      flex: 1 1 16rem;
+      min-height: 2.75rem;
+      padding: var(--space-xs) var(--space-sm);
+      font: inherit;
+      color: var(--text-main);
+      background-color: var(--bg-page);
+      border: 0.125rem solid var(--border-strong);
+      border-radius: var(--radius);
+    }
+
+    .filter-label {
+      margin: 0 0 var(--space-xs);
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      margin-bottom: var(--space-md);
+    }
+
+    button {
+      min-height: 2.75rem;
+      padding: 0.45rem 0.9rem;
+      font: inherit;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--text-main);
+      background-color: var(--bg-subtle);
+      border: 0.125rem solid var(--border-strong);
+      border-radius: var(--radius);
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: var(--bg-card);
+      border-color: var(--accent);
+    }
+
+    button[aria-pressed="true"] {
+      background-color: var(--accent);
+      color: var(--accent-text);
+      border-color: var(--accent);
+    }
+
+    .reset-button {
+      background-color: var(--bg-card);
+      border-color: var(--border-strong);
+    }
+
+    .status-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+      justify-content: space-between;
+      padding-top: var(--space-xs);
+      border-top: 0.0625rem solid var(--border-main);
+    }
+
+    .status-count {
+      margin: 0;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .noscript-note {
+      margin: var(--space-md) 0 0;
+      padding: var(--space-sm) var(--space-md);
+      background-color: var(--bg-subtle);
+      border: 0.125rem solid var(--border-strong);
+      border-radius: var(--radius);
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .faq-item {
+      background-color: var(--bg-card);
+      border: 0.125rem solid var(--border-main);
+      border-radius: var(--radius);
+      padding: var(--space-md);
+    }
+
+    .faq-category {
+      display: inline-block;
+      margin: 0 0 var(--space-xs);
+      padding: 0.15rem 0.6rem;
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--text-sub);
+      background-color: var(--bg-subtle);
+      border: 0.0625rem solid var(--border-strong);
+      border-radius: 0.25rem;
+    }
+
+    .contact-list {
+      margin: var(--space-sm) 0 0;
+      padding: var(--space-sm) var(--space-md);
+      list-style: none;
+      background-color: var(--bg-subtle);
+      border: 0.0625rem solid var(--border-main);
+      border-radius: var(--radius);
+    }
+
+    .contact-list li + li {
+      margin-top: var(--space-sm);
+      padding-top: var(--space-sm);
+      border-top: 0.0625rem solid var(--border-main);
+    }
+
+    .contact-note {
+      display: block;
+      margin-top: 0.35rem;
+      font-size: 0.9375rem;
+      color: var(--text-sub);
+    }
+
+    .todo-marker {
+      display: inline;
+      padding: 0.05rem 0.3rem;
+      background-color: var(--bg-warn);
+      color: var(--text-warn);
+      border: 0.0625rem solid var(--border-warn);
+      border-radius: 0.2rem;
+      font-weight: 700;
+    }
+
+    .empty-state {
+      margin-top: var(--space-md);
+      padding: var(--space-md);
+      background-color: var(--bg-card);
+      border: 0.125rem solid var(--border-strong);
+      border-radius: var(--radius);
+    }
+
+    .return-nav {
+      background-color: var(--bg-card);
+      border: 0.125rem solid var(--border-main);
+      border-radius: var(--radius);
+      padding: var(--space-md);
+    }
+
+    .return-nav ul {
+      margin: var(--space-xs) 0 0;
+      padding-left: 1.25rem;
+    }
+
+    .return-nav li + li {
+      margin-top: var(--space-xs);
+    }
+
+    footer.site-footer {
+      margin-top: var(--space-lg);
+      background-color: var(--bg-card);
+      border-top: 0.125rem solid var(--border-main);
+      color: var(--text-sub);
+      font-size: 0.9375rem;
+    }
+
+    .meta-note {
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    @media (forced-colors: active) {
+      button[aria-pressed="true"] {
+        background-color: Highlight;
+        color: HighlightText;
+        border-color: Highlight;
+      }
+
+      :focus-visible,
+      .skip-link:focus,
+      .skip-link:focus-visible {
+        outline: 0.1875rem solid Highlight;
+      }
+    }
+
+    @media print {
+      body {
+        background-color: #ffffff;
+        color: #000000;
+      }
+
+      .skip-link,
+      #faq-controls-section {
+        display: none !important;
+      }
+
+      .faq-item {
+        break-inside: avoid;
+        border-color: #000000;
+      }
+
+      a {
+        color: #000000;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">本文へ移動</a>
+
+  <header class="site-header">
+    <div class="container">
+      <h1>よくあるご質問（FAQ）</h1>
+      <p class="lead">筑紫野市の政治活動に関する、役割・財源・アクセシビリティ・ご連絡先についての質問と回答です。</p>
+    </div>
+  </header>
+
+  <main id="main-content" class="container" tabindex="-1">
+    <noscript>
+      <p class="noscript-note">JavaScriptが無効なため検索やカテゴリー絞り込みは使えませんが、すべての質問と回答（全6件）を以下に表示しています。</p>
+    </noscript>
+
+    <section id="faq-controls-section" class="section-block" aria-labelledby="search-heading" hidden>
+      <h2 id="search-heading">質問を探す</h2>
+      <div class="controls-panel">
+        <div class="search-row">
+          <label class="search-label" for="faq-search">キーワード検索（質問・回答・カテゴリーから探せます）</label>
+          <div class="search-input-wrap">
+            <input
+              type="search"
+              id="faq-search"
+              name="q"
+              autocomplete="off"
+              aria-describedby="search-hint faq-count"
+              placeholder="例：財源、訪問施術、連絡先"
+            >
+          </div>
+          <p id="search-hint" class="contact-note">入力すると自動で絞り込みます。Escキーで入力欄を消去できます。</p>
+        </div>
+
+        <p id="filter-label" class="filter-label">カテゴリーで絞り込む</p>
+        <div class="filter-group" role="group" aria-labelledby="filter-label">
+          <button type="button" class="filter-btn" data-category="all" aria-pressed="true">すべて</button>
+          <button type="button" class="filter-btn" data-category="市議の役割" aria-pressed="false">市議の役割</button>
+          <button type="button" class="filter-btn" data-category="財政・見直し" aria-pressed="false">財政・見直し</button>
+          <button type="button" class="filter-btn" data-category="暮らし・アクセシビリティ" aria-pressed="false">暮らし・アクセシビリティ</button>
+          <button type="button" class="filter-btn" data-category="連絡・運用" aria-pressed="false">連絡・運用</button>
+        </div>
+
+        <div class="status-row">
+          <p id="faq-count" class="status-count" role="status" aria-live="polite" aria-atomic="true">全6件中 6件を表示しています。</p>
+          <button type="button" id="faq-reset" class="reset-button">検索条件をリセット</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="faq-list-heading">
+      <h2 id="faq-list-heading">質問と回答一覧</h2>
+
+      <div id="faq-list" class="faq-list">
+        <article class="faq-item" id="q1" data-category="市議の役割" aria-labelledby="q1-heading">
+          <p class="faq-category">カテゴリー：市議の役割</p>
+          <h3 id="q1-heading">【Q1】市議会議員に「できること」と「できないこと」は何ですか？</h3>
+          <p>市議会議員の主な役割は、市の予算や条例を審議・議決すること、市の仕事が適切に進んでいるか点検すること、現場の声をもとに改善を提案すること、そして市民と行政の橋渡し役を担うことです。</p>
+          <p>一方で、市議ひとりの判断で制度を無料化したり、施設を建設したり、個別の行政手続きを決定したりすることはできません。できることとできないことを正直にお伝えしながら、皆さまと一緒に考え、議会の場から必要な点検や提案を行います。</p>
+        </article>
+
+        <article class="faq-item" id="q2" data-category="財政・見直し" aria-labelledby="q2-heading">
+          <p class="faq-category">カテゴリー：財政・見直し</p>
+          <h3 id="q2-heading">【Q2】福祉や移動支援などの課題に、限られた財源の中でどう向き合いますか？</h3>
+          <p>筑紫野市の財源には限りがあるため、新しい負担や施策を増やすことだけを前提にはしません。まず既存の事業や予算の使い方に重複や形骸化がないかを現場目線で点検し、優先順位や仕組みの見直しを含めて議会から提案していく考えです。</p>
+          <p>地域の課題や負担のバランスについて、皆さまと一緒に考えながら改善の道を探ります。</p>
+        </article>
+
+        <article class="faq-item" id="q3" data-category="暮らし・アクセシビリティ" aria-labelledby="q3-heading">
+          <p class="faq-category">カテゴリー：暮らし・アクセシビリティ</p>
+          <h3 id="q3-heading">【Q3】「訪問施術の現場から」見えてきた暮らしの課題にはどのようなものがありますか？</h3>
+          <p>ご自宅へ伺う訪問施術の現場から、在宅で過ごす方やご家族の、暮らしや移動、制度窓口の分かりやすさなどにまつわる困りごとに触れてきました。</p>
+          <p>こうした現場の声と、市の公開情報や制度の仕組みを照らし合わせながら、行政と市民の橋渡し役として議会の場から点検や改善を提案していきたいと考えています。</p>
+        </article>
+
+        <article class="faq-item" id="q4" data-category="暮らし・アクセシビリティ" aria-labelledby="q4-heading">
+          <p class="faq-category">カテゴリー：暮らし・アクセシビリティ</p>
+          <h3 id="q4-heading">【Q4】視覚障害や盲ろう（視覚・聴覚の重複障害）がある方でも読みやすい仕組みですか？</h3>
+          <p>画像やチラシの内容だけで情報を終わらせず同じ内容をテキストでも提供すること、装飾記号や絵文字を控えること、文字の拡大表示や音声読み上げ・点字ディスプレイでの閲覧に配慮した構成にすることに取り組んでいます。</p>
+          <p>ただし、お使いの端末やOS、読み上げソフトのバージョンによっては、想定どおりに表示・読み上げられない場合があります。使いにくい箇所やお気づきの点があればお知らせいただければ、順次見直します。</p>
+        </article>
+
+        <article class="faq-item" id="q5" data-category="暮らし・アクセシビリティ" aria-labelledby="q5-heading">
+          <p class="faq-category">カテゴリー：暮らし・アクセシビリティ</p>
+          <h3 id="q5-heading">【Q5】特定の地区や駅周辺だけに向けた活動ですか？</h3>
+          <p>いいえ。特定の駅周辺や一部の地区だけでなく、筑紫野市内全域の暮らしに目を向けて、それぞれの地域が抱える課題を把握し、行政の仕組みの点検や提案につなげる方針です。</p>
+        </article>
+
+        <article class="faq-item" id="q6" data-category="連絡・運用" aria-labelledby="q6-heading">
+          <p class="faq-category">カテゴリー：連絡・運用</p>
+          <h3 id="q6-heading">【Q6】相談や連絡はどこへ送ればいいですか？治療院の予約窓口とは別ですか？</h3>
+          <p>政治活動・後援会の窓口と、本業（訪問施術）の連絡先は完全に分けて運用しています。施術のご予約や治療院へのご連絡はお受けしていません。</p>
+          <p>ご相談やお気づきの点は、以下の連絡先からお送りください。お名前やご住所の記載は、差し支えない範囲で構いません。いただいたお声は今後の活動の参考にさせていただき、可能な範囲で順次ご返信しますが、都合によりお時間をいただく場合や、内容によっては個別にご返信できない場合もあります。</p>
+          <p>急を要する事故や体調不良などは、110番または119番へご連絡ください。</p>
+          <ul class="contact-list">
+            <li>
+              メールでのご連絡先：<a href="mailto:kiyokawa.chikushino@gmail.com">kiyokawa.chikushino@gmail.com</a>
+            </li>
+            <li>
+              公式LINE：<a href="https://lin.ee/ysUaWLL" target="_blank" rel="noopener noreferrer">清川徳朗後援会 公式LINE（友だち追加・新しいタブで開く）</a>
+              <span class="contact-note">パソコンから開くとQRコードが表示されます。LINEアプリでID検索する場合は @092fetup（先頭は半角アットマーク、次の文字は数字のゼロ）と入力してください。</span>
+            </li>
+          </ul>
+        </article>
+      </div>
+
+      <div id="faq-empty" class="empty-state" hidden>
+        <p>条件に一致する質問は見つかりませんでした。</p>
+        <p>別のキーワードやカテゴリーをお試しいただくか、「検索条件をリセット」ボタンですべての質問に戻ってください。</p>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <h2 id="related-nav-heading">関連ページ</h2>
+      <nav class="return-nav" aria-labelledby="related-nav-heading">
+        <ul>
+          <li><a href="profile.html">プロフィールへ戻る</a></li>
+          <li><a href="chikushino-compass.html">支援・情報ページ（ちくしのコンパス）へ戻る</a></li>
+        </ul>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <section aria-labelledby="about-heading">
+        <h2 id="about-heading">このページについて</h2>
+        <p class="meta-note">最終確認日：<time datetime="2026-12-22">2026年12月22日</time></p>
+        <p>本ページの案内は政治活動に関する一般的な説明です。個別の市制度や最新条件は筑紫野市公式サイト・担当課へご確認ください。</p>
+      </section>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var controlsSection = document.getElementById("faq-controls-section");
+      var searchInput = document.getElementById("faq-search");
+      var filterButtons = Array.prototype.slice.call(document.querySelectorAll(".filter-btn"));
+      var resetButton = document.getElementById("faq-reset");
+      var faqItems = Array.prototype.slice.call(document.querySelectorAll(".faq-item"));
+      var countStatus = document.getElementById("faq-count");
+      var emptyState = document.getElementById("faq-empty");
+
+      if (!controlsSection || !searchInput || !resetButton || !countStatus || !emptyState) {
+        return;
+      }
+
+      var totalCount = faqItems.length;
+      var activeCategory = "all";
+
+      function normalizeText(value) {
+        return (value || "").normalize("NFKC").toLowerCase().trim();
+      }
+
+      function updateFilter() {
+        var query = normalizeText(searchInput.value);
+        var visibleCount = 0;
+
+        faqItems.forEach(function (item) {
+          var itemCategory = item.getAttribute("data-category") || "";
+          var itemText = normalizeText(item.textContent);
+          var matchesCategory = activeCategory === "all" || itemCategory === activeCategory;
+          var matchesQuery = query === "" || itemText.indexOf(query) !== -1;
+          var shouldShow = matchesCategory && matchesQuery;
+
+          item.hidden = !shouldShow;
+          if (shouldShow) {
+            visibleCount += 1;
+          }
+        });
+
+        var categoryLabel = activeCategory === "all" ? "すべて" : activeCategory;
+        if (query === "" && activeCategory === "all") {
+          countStatus.textContent = "全" + totalCount + "件中 " + visibleCount + "件を表示しています。";
+        } else {
+          countStatus.textContent =
+            "絞り込み結果（カテゴリー：" + categoryLabel + (query ? "／キーワード：" + searchInput.value.trim() : "") + "）：全" +
+            totalCount + "件中 " + visibleCount + "件を表示しています。";
+        }
+
+        emptyState.hidden = visibleCount !== 0;
+      }
+
+      filterButtons.forEach(function (button) {
+        button.addEventListener("click", function () {
+          activeCategory = button.getAttribute("data-category") || "all";
+          filterButtons.forEach(function (btn) {
+            btn.setAttribute("aria-pressed", btn === button ? "true" : "false");
+          });
+          updateFilter();
+        });
+      });
+
+      searchInput.addEventListener("input", updateFilter);
+
+      searchInput.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && searchInput.value !== "") {
+          event.preventDefault();
+          searchInput.value = "";
+          updateFilter();
+        }
+      });
+
+      resetButton.addEventListener("click", function () {
+        searchInput.value = "";
+        activeCategory = "all";
+        filterButtons.forEach(function (btn) {
+          btn.setAttribute("aria-pressed", btn.getAttribute("data-category") === "all" ? "true" : "false");
+        });
+        updateFilter();
+        searchInput.focus();
+      });
+
+      controlsSection.hidden = false;
+      updateFilter();
+    })();
+  </script>
+</body>
+</html>

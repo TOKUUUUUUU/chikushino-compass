@@ -479,6 +479,39 @@
       cursor: not-allowed;
     }
 
+    /* 関連リンク */
+    .related-links {
+      padding: 0 0.889rem 0.667rem;
+      background-color: #E6F8FA;
+    }
+
+    .related-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      text-decoration: underline;
+      text-underline-offset: 0.18rem;
+      min-height: 2.75rem;
+      padding: 0.556rem 0.778rem;
+      border-radius: 14px;
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.4;
+      background-color: #FFFFFF;
+      color: #007d8e;
+      border: 2px solid #00b7ce;
+      box-shadow: 0 3px 8px rgba(0, 183, 206, 0.12);
+      transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease;
+    }
+
+    .related-link:hover,
+    .related-link:active {
+      transform: translateY(2px);
+      box-shadow: 0 1px 3px rgba(0, 183, 206, 0.18);
+      background-color: #f4fcfd;
+    }
+
     /* 最下部フッター（免責事項） */
     .app-footer {
       padding: 0.667rem 0.889rem 1.111rem;
@@ -506,6 +539,7 @@
       body,
       .app-shell,
       .bottom-nav,
+      .related-links,
       .app-footer {
         background-color: #121619;
         color: #f3f6f8;
@@ -646,6 +680,18 @@
         border-color: #36414a;
       }
 
+      .related-link {
+        background-color: #1b2126;
+        color: #5ce1e6;
+        border-color: #5ce1e6;
+        box-shadow: none;
+      }
+
+      .related-link:hover,
+      .related-link:active {
+        background-color: #242c33;
+      }
+
       button:focus-visible,
       a:focus-visible {
         outline-color: #ffd166;
@@ -717,6 +763,20 @@
         border-color: GrayText;
       }
 
+      .related-link {
+        forced-color-adjust: auto;
+        background-color: ButtonFace;
+        color: LinkText;
+        border: 2px solid ButtonText;
+        box-shadow: none;
+      }
+
+      .related-link:hover,
+      .related-link:active {
+        border-color: Highlight;
+        outline: 2px solid Highlight;
+      }
+
       .category-btn:hover,
       .category-btn:active,
       .choice-btn:hover,
@@ -755,6 +815,10 @@
     <nav class="bottom-nav" aria-label="画面操作">
       <button type="button" id="btn-back" class="nav-btn">1つ前に戻る</button>
       <button type="button" id="btn-reset" class="nav-btn">最初からやり直す</button>
+    </nav>
+
+    <nav class="related-links" aria-label="関連リンク">
+      <a class="related-link" href="faq.html">よくある質問（FAQ）</a>
     </nav>
 
     <footer class="app-footer">
